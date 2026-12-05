@@ -1,0 +1,12 @@
+8 False scratch=0.63707 random=0.66049 uniform=0.66054 global=0.66250 conditional=0.67173
+8 True scratch=0.63664 random=0.66839 uniform=0.67857 global=0.61072 conditional=0.65955
+32 False scratch=0.73743 random=0.73820 uniform=0.73615 global=0.74742 conditional=0.76049
+32 True scratch=0.73599 random=0.75007 uniform=0.75320 global=0.72970 conditional=0.75645
+scratch 0.6867825190226237
+random 0.7042907079060873
+uniform 0.707116444905599
+global 0.6875858306884766
+conditional 0.7120542526245117
+conditional-global 0.024468421936035156 95% halfwidth 0.0012073237535038305
+seconds 3.5578762929999925
+Checkpoint: 12 seeds, 24576 held-out tasks, 5 selected candidates per search, 16 validation labels plus 8 or 32 support labels. Conditional search loses to uniform on shifted 8-shot tasks. Offline cost not matched against untrained baselines; full grid precomputed for evaluation. No recursive improvement or novelty established. Next: diverse conditional shortlist vs uniform, matched offline budget and sequential search.
