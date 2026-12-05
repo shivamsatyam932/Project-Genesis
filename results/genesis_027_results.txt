@@ -1,0 +1,53 @@
+                              acc      loss  updates   seconds  gradient_examples
+mix       method                                                                 
+challenge initial        0.798620  0.473913     12.0  0.000026              112.0
+          progress       0.830467  0.448626     12.0  0.000052              112.0
+          split_blend    0.798340  0.483366     12.0  0.000060               56.0
+          split_train    0.796984  0.485994     12.0  0.000047               56.0
+          split_uniform  0.793457  0.491793     12.0  0.000016               56.0
+          split_val      0.793104  0.485226     12.0  0.000047               56.0
+          uniform        0.827067  0.456659     12.0  0.000020              112.0
+mixed     initial        0.929127  0.300803     12.0  0.000027              112.0
+          progress       0.912742  0.371379     12.0  0.000052              112.0
+          split_blend    0.896313  0.394577     12.0  0.000060               56.0
+          split_train    0.898220  0.384341     12.0  0.000047               56.0
+          split_uniform  0.883364  0.384910     12.0  0.000017               56.0
+          split_val      0.894079  0.399642     12.0  0.000048               56.0
+          uniform        0.894179  0.372513     12.0  0.000020              112.0
+unseen    initial        0.770535  0.545214     12.0  0.000026              112.0
+          progress       0.779577  0.687126     12.0  0.000054              112.0
+          split_blend    0.752866  0.724206     12.0  0.000060               56.0
+          split_train    0.754702  0.712387     12.0  0.000047               56.0
+          split_uniform  0.736491  0.659526     12.0  0.000016               56.0
+          split_val      0.748002  0.739682     12.0  0.000048               56.0
+          uniform        0.758111  0.633113     12.0  0.000020              112.0
+overall                     acc      loss   seconds  gradient_examples
+method                                                        
+initial        0.832761  0.439977  0.000026              112.0
+progress       0.840929  0.502377  0.000053              112.0
+split_blend    0.815840  0.534049  0.000060               56.0
+split_train    0.816635  0.527574  0.000047               56.0
+split_uniform  0.804437  0.512076  0.000016               56.0
+split_val      0.811728  0.541517  0.000048               56.0
+uniform        0.826452  0.487428  0.000020              112.0
+method     initial  progress  split_blend  split_train  split_uniform  split_val   uniform
+examples                                                                                  
+4         0.815710  0.822944     0.782019     0.781829       0.773329   0.776548  0.808901
+8         0.839021  0.846752     0.823604     0.824779       0.811623   0.818685  0.830702
+16        0.843551  0.853091     0.841896     0.843298       0.828360   0.839952  0.839753
+challenge
+split_val split_train delta -0.38791232638889045 CI [-0.54299706 -0.2328276 ]
+split_blend split_train delta 0.13563368055555616 CI [0.06486691 0.20640045]
+split_val uniform delta -3.396267361111114 CI [-3.70405245 -3.08848227]
+initial uniform delta -2.8446903935185204 CI [-3.14057697 -2.54880382]
+mixed
+split_val split_train delta -0.41413483796296413 CI [-0.58925876 -0.23901091]
+split_blend split_train delta -0.19079137731481585 CI [-0.33442978 -0.04715297]
+split_val uniform delta -0.009946469907409772 CI [-0.47473916  0.45484623]
+initial uniform delta 3.4948278356481466 CI [3.03725882 3.95239685]
+unseen
+split_val split_train delta -0.6700303819444429 CI [-0.98086259 -0.35919818]
+split_blend split_train delta -0.1835575810185175 CI [-0.38858877  0.02147361]
+split_val uniform delta -1.0109230324074072 CI [-2.29393469  0.27208862]
+initial uniform delta 1.2424045138888895 CI [-0.86418688  3.3489959 ]
+rows 72576 runtime 5.377526591000006

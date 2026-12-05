@@ -1,0 +1,54 @@
+                           loss       acc
+split  method                            
+source adaptive_chain  0.937837  0.792491
+       anneal          0.941018  0.790899
+       chain           0.937886  0.792057
+       fixed0.03       2.419502  0.498853
+       fixed0.15       1.673255  0.540527
+       fixed0.6        0.980771  0.767708
+       fixed2.4        1.714426  0.841968
+       greedy          0.936010  0.792681
+       manual          0.955012  0.778814
+       random          0.936097  0.787684
+target adaptive_chain  0.180175  0.933586
+       anneal          0.181376  0.932780
+       chain           0.175665  0.935238
+       fixed0.03       0.892470  0.666479
+       fixed0.15       0.588067  0.739819
+       fixed0.6        0.313207  0.870109
+       fixed2.4        0.185583  0.933879
+       greedy          0.175618  0.935352
+       manual          0.266707  0.894409
+       random          0.178415  0.934440
+examples              4         16
+method                            
+adaptive_chain  0.912760  0.954411
+anneal          0.911182  0.954378
+chain           0.914762  0.955713
+fixed0.03       0.678776  0.654183
+fixed0.15       0.743294  0.736344
+fixed0.6        0.845475  0.894743
+fixed2.4        0.913623  0.954134
+greedy          0.915055  0.955648
+manual          0.872933  0.915885
+random          0.913835  0.955046
+budget                8         16        32        48
+method                                                
+adaptive_chain  0.230208  0.205112  0.188378  0.180175
+anneal          0.233075  0.210191  0.190164  0.181376
+chain           0.213374  0.202679  0.184089  0.175665
+greedy          0.227765  0.200978  0.180895  0.175618
+random          0.202042  0.193233  0.179976  0.178415
+adaptive minus greedy 0.004557034664925308 [-0.00187538  0.01098945]
+adaptive minus anneal -0.0012004298827725652 [-0.0130186   0.01061774]
+adaptive minus chain 0.004509979759336241 [-0.0017265   0.01074646]
+adaptive minus random 0.0017605945806074333 [-0.00594126  0.00946245]
+adaptive minus fixed2.4 -0.005407980552238765 [-0.01253252  0.00171656]
+search seconds method
+adaptive_chain    0.137759
+anneal            0.111250
+chain             0.110902
+greedy            0.099994
+random            0.125351
+Name: seconds, dtype: float64
+rows 153600 gradient updates 1290240 runtime 17.072838488000002

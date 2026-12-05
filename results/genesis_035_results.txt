@@ -1,0 +1,81 @@
+                   acc      loss   seconds
+policy                                    
+absolute      0.853877  0.402408  0.003327
+alignment     0.846913  0.388211  0.004433
+initial       0.849071  0.404681  0.002590
+paired        0.855645  0.394199  0.003369
+paired_local  0.856280  0.392858  0.003438
+progress      0.865768  0.427225  0.003811
+uniform       0.858600  0.407245  0.002329
+unpaired      0.855306  0.392833  0.003446
+                             acc      loss   seconds
+group     policy                                    
+challenge absolute      0.817525  0.446893  0.003334
+          alignment     0.798625  0.458008  0.004456
+          initial       0.807665  0.454968  0.002628
+          paired        0.819689  0.445558  0.003417
+          paired_local  0.823669  0.442301  0.003396
+          progress      0.840034  0.427858  0.003770
+          uniform       0.835693  0.435393  0.002347
+          unpaired      0.819065  0.444903  0.003397
+familiar  absolute      0.966051  0.214930  0.003271
+          alignment     0.966010  0.216351  0.004424
+          initial       0.965868  0.213980  0.002574
+          paired        0.966125  0.215178  0.003324
+          paired_local  0.966180  0.214871  0.003274
+          progress      0.965827  0.213632  0.003781
+          uniform       0.966675  0.216036  0.002300
+          unpaired      0.966017  0.214779  0.003318
+unseen    absolute      0.778056  0.545401  0.003377
+          alignment     0.776103  0.490274  0.004418
+          initial       0.773682  0.545093  0.002567
+          paired        0.781121  0.521860  0.003367
+          paired_local  0.778992  0.521403  0.003645
+          progress      0.791443  0.640183  0.003881
+          uniform       0.773431  0.570307  0.002339
+          unpaired      0.780836  0.518817  0.003621
+                            acc      loss   seconds
+examples policy                                    
+4        absolute      0.838311  0.423160  0.002870
+         alignment     0.829712  0.410587  0.004008
+         initial       0.834192  0.426512  0.002282
+         paired        0.839799  0.414640  0.003015
+         paired_local  0.840309  0.413848  0.003062
+         progress      0.850016  0.445826  0.003435
+         uniform       0.843257  0.426316  0.002042
+         unpaired      0.839401  0.412691  0.003229
+16       absolute      0.869444  0.381656  0.003784
+         alignment     0.864113  0.365835  0.004858
+         initial       0.863950  0.382849  0.002897
+         paired        0.871492  0.373757  0.003723
+         paired_local  0.872251  0.371868  0.003815
+         progress      0.881519  0.408623  0.004187
+         uniform       0.873942  0.388174  0.002616
+         unpaired      0.871211  0.372974  0.003662
+                   acc      loss   seconds
+policy                                    
+absolute      0.853877  0.402408  0.003327
+alignment     0.846913  0.388211  0.004433
+initial       0.849071  0.404681  0.002590
+paired        0.855645  0.394199  0.003369
+paired_local  0.856280  0.392858  0.003438
+progress      0.865768  0.427225  0.003811
+uniform       0.858600  0.407245  0.002329
+unpaired      0.855306  0.392833  0.003446
+paired minus unpaired 0.0013658906135477905 [-0.00275207  0.00548386]
+paired minus absolute -0.008209131517479921 [-0.01527199 -0.00114627]
+paired minus paired_local 0.0013406547153683931 [-0.00130819  0.0039895 ]
+paired minus alignment 0.00598778148467146 [-0.00042088  0.01239644]
+paired minus uniform -0.013046462679646723 [-2.60189127e-02 -7.40126450e-05]
+paired minus progress -0.03302588436036813 [-0.07247378  0.00642201]
+reward sd policy
+absolute        0.161541
+alignment       0.060734
+initial         0.046919
+paired          0.060473
+paired_local    0.057577
+progress        0.081342
+uniform         0.000000
+unpaired        0.085444
+Name: reward, dtype: float64
+rows 6144 runtime 15.890746446000009

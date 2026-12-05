@@ -1,0 +1,59 @@
+                             loss       acc
+split  method                              
+source delayed           0.907358  0.794442
+       delayed_frozen    0.907358  0.794442
+       fixed0.03         2.375293  0.505547
+       fixed0.15         1.641254  0.546582
+       fixed0.6          0.955434  0.771666
+       fixed2.4          1.704934  0.845017
+       immediate         0.909840  0.795020
+       immediate_frozen  0.909840  0.795020
+       manual            0.928070  0.782731
+       random            0.909990  0.792263
+       uniform           0.909467  0.793736
+target delayed           0.182281  0.932235
+       delayed_frozen    0.184384  0.931641
+       fixed0.03         0.876512  0.670565
+       fixed0.15         0.582177  0.742871
+       fixed0.6          0.317136  0.869019
+       fixed2.4          0.190491  0.931038
+       immediate         0.184796  0.931258
+       immediate_frozen  0.183358  0.931917
+       manual            0.264504  0.895353
+       random            0.188266  0.929785
+       uniform           0.187278  0.931242
+examples                4         16
+method                              
+delayed           0.909456  0.955013
+delayed_frozen    0.908952  0.954329
+fixed0.03         0.679964  0.661165
+fixed0.15         0.744206  0.741536
+fixed0.6          0.843896  0.894141
+fixed2.4          0.909245  0.952832
+immediate         0.908236  0.954281
+immediate_frozen  0.908919  0.954915
+manual            0.874528  0.916178
+random            0.907161  0.952409
+uniform           0.908610  0.953874
+budget                  8         16        32        48
+method                                                  
+delayed           0.227223  0.202117  0.185380  0.182281
+delayed_frozen    0.222772  0.197720  0.185822  0.184384
+immediate         0.234492  0.211797  0.189020  0.184796
+immediate_frozen  0.222678  0.200282  0.184217  0.183358
+random            0.209147  0.205358  0.196635  0.188266
+uniform           0.230650  0.198366  0.190354  0.187278
+delayed minus immediate -0.002515346744379133 [-0.00728328  0.00225259]
+delayed minus uniform -0.004996947189863717 [-0.01187476  0.00188087]
+delayed minus random -0.005984984864644245 [-0.01272837  0.0007584 ]
+delayed minus fixed2.4 -0.00821017888662238 [-0.01166216 -0.0047582 ]
+delayed_frozen minus immediate_frozen 0.0010262343983552223 [-0.00369027  0.00574274]
+search seconds method
+delayed             0.158705
+delayed_frozen      0.173408
+immediate           0.163881
+immediate_frozen    0.170690
+random              0.126316
+uniform             0.110178
+Name: seconds, dtype: float64
+rows 168960 gradient updates 1290240 runtime 15.669259169

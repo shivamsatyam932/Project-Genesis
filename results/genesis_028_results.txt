@@ -1,0 +1,49 @@
+                                   acc      loss  updates   seconds  gradient_examples
+mix       method                                                                      
+challenge aligned_progress    0.829924  0.434837     12.0  0.000061              112.0
+          alignment           0.796070  0.461441     12.0  0.000060              112.0
+          initial             0.802716  0.458850     12.0  0.000023              112.0
+          positive_alignment  0.808919  0.451733     12.0  0.000060              112.0
+          progress            0.835540  0.432159     12.0  0.000046              112.0
+          uniform             0.830991  0.440171     12.0  0.000017              112.0
+mixed     aligned_progress    0.914225  0.356555     12.0  0.000060              112.0
+          alignment           0.918828  0.289747     12.0  0.000060              112.0
+          initial             0.932292  0.274267     12.0  0.000023              112.0
+          positive_alignment  0.908728  0.361785     12.0  0.000061              112.0
+          progress            0.913791  0.358017     12.0  0.000045              112.0
+          uniform             0.895228  0.358089     12.0  0.000019              112.0
+unseen    aligned_progress    0.770472  0.737610     12.0  0.000060              112.0
+          alignment           0.768139  0.534198     12.0  0.000058              112.0
+          initial             0.766095  0.597599     12.0  0.000023              112.0
+          positive_alignment  0.767442  0.731191     12.0  0.000061              112.0
+          progress            0.768320  0.749454     12.0  0.000046              112.0
+          uniform             0.746446  0.669378     12.0  0.000017              112.0
+overall                          acc      loss   seconds  gradient_examples
+method                                                             
+aligned_progress    0.838207  0.509667  0.000060              112.0
+alignment           0.827679  0.428462  0.000059              112.0
+initial             0.833701  0.443572  0.000023              112.0
+positive_alignment  0.828363  0.514903  0.000061              112.0
+progress            0.839217  0.513210  0.000046              112.0
+uniform             0.824222  0.489213  0.000018              112.0
+method    aligned_progress  alignment   initial  positive_alignment  progress   uniform
+examples                                                                               
+4                 0.825005   0.813323  0.819815            0.810149  0.827058  0.811804
+8                 0.838741   0.828333  0.834663            0.828821  0.838903  0.824571
+16                0.850875   0.841381  0.846625            0.846119  0.851689  0.836290
+challenge
+alignment progress delta -3.946940104166669 CI [-4.35404446 -3.53983574]
+aligned_progress progress delta -0.5615234375000019 CI [-0.68807137 -0.43497551]
+positive_alignment progress delta -2.6620370370370376 CI [-2.92269945 -2.40137463]
+aligned_progress uniform delta -0.10669849537036831 CI [-0.38309002  0.16969303]
+mixed
+alignment progress delta 0.5036530671296281 CI [-0.2031866   1.21049273]
+aligned_progress progress delta 0.043402777777776236 CI [-0.02337432  0.11017987]
+positive_alignment progress delta -0.5063657407407431 CI [-0.76831794 -0.24441354]
+aligned_progress uniform delta 1.899775752314816 CI [1.38101731 2.4185342 ]
+unseen
+alignment progress delta -0.018084490740741328 CI [-1.50075722  1.46458824]
+aligned_progress progress delta 0.2152054398148149 CI [0.00836196 0.42204892]
+positive_alignment progress delta -0.087709780092593 CI [-0.60325984  0.42784028]
+aligned_progress uniform delta 2.40252459490741 CI [1.21527439 3.5897748 ]
+rows 62208 runtime 5.465624719000001

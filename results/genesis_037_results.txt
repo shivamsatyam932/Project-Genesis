@@ -1,0 +1,58 @@
+                 acc      loss  transfer_acc  transfer_loss
+policy                                                     
+discounted  0.747287  1.248952      0.717339       1.283448
+fixed_0     0.505129  2.369082      0.504507       2.100795
+fixed_1     0.546687  1.633992      0.532118       1.564245
+fixed_2     0.772548  0.957955      0.730729       0.979985
+fixed_3     0.846448  1.649742      0.818034       1.869824
+random      0.669683  1.661340      0.648720       1.616826
+reset       0.743699  1.284668      0.716674       1.290683
+stationary  0.724544  1.264029      0.690907       1.294770
+window      0.743019  1.262158      0.715379       1.312288
+sample accuracy examples          4         16
+policy                        
+discounted  0.732711  0.761863
+fixed_0     0.503921  0.506337
+fixed_1     0.541652  0.551722
+fixed_2     0.758579  0.786516
+fixed_3     0.847613  0.845284
+random      0.670197  0.669170
+reset       0.734780  0.752619
+stationary  0.702300  0.746788
+window      0.733608  0.752431
+regime loss regime             0         1         2
+policy                                  
+discounted  0.034997  3.277452  0.434406
+fixed_0     0.029388  5.659600  1.418259
+fixed_1     0.030609  4.088555  0.782812
+fixed_2     0.034125  2.457685  0.382055
+fixed_3     0.045743  4.707111  0.196372
+random      0.035370  4.247387  0.701263
+reset       0.036056  3.422910  0.395037
+stationary  0.034337  3.284516  0.473234
+window      0.034631  3.289694  0.462150
+early after switch policy
+discounted    1.440936
+fixed_0       2.355867
+fixed_1       1.615612
+fixed_2       0.937056
+fixed_3       1.623231
+random        1.622299
+reset         1.495962
+stationary    1.275513
+window        1.441424
+late policy
+discounted    1.118575
+fixed_0       2.403518
+fixed_1       1.650604
+fixed_2       0.967122
+fixed_3       1.583657
+random        1.681280
+reset         1.171549
+stationary    1.216977
+window        1.127181
+discounted vs stationary -0.01507735936563461 [-0.07946961  0.0493149 ]
+window vs stationary -0.0018709858398458328 [-0.09722353  0.09348156]
+reset vs stationary 0.020638486731076728 [-0.03633933  0.0776163 ]
+policy seconds {'stationary': 1.7153118889999632, 'discounted': 1.6178458680019503, 'window': 1.4331942350006557, 'reset': 1.4014489799991168, 'random': 1.5182348209996803, 'fixed_0': 1.4866681070001562, 'fixed_1': 1.4824644539995688, 'fixed_2': 1.4637162959992907, 'fixed_3': 1.4884978779990377}
+rows 38880 updates per policy 155520 runtime 15.789068380000003
