@@ -1,0 +1,11 @@
+GEN-068 measured output (summary, rounded)
+Columns: weights 0,1,4,16, calibrated global, calibrated route
+overall [72.22907172 72.68385145 72.66242133 72.60748969 72.60748969 72.6751709]
+by labels 8 [70.28767904 71.12169054 71.13742405 71.03420681 71.03420681 71.08601888]
+16 [74.17046441 74.24601237 74.18741862 74.18077257 74.18077257 74.26432292]
+by scale 1 [71.36922201 72.75126139 72.80253092 72.99662272 72.99662272 72.99662272]
+2 [73.28125 73.40474447 73.46801758 73.25276693 73.25276693 73.44563802]
+4 [72.03674316 71.8955485 71.71671549 71.57307943 71.57307943 71.58325195]
+route-global pp and SE 0.06768120659722177 0.03543823201818952
+seconds 8.531585266000008
+Eight seeds, 2304 calibration tasks, 5760 test tasks. Equal label budgets and calibration outcomes for learned policies, not exact FLOPs. Oracle pool scale supplied; synthetic knowledge only. No convincing advantage over fixed weights. Next: estimate scale from unlabeled examples and test on unseen anisotropy. No novelty or recursive improvement claim.
