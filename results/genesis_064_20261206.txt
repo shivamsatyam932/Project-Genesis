@@ -1,0 +1,11 @@
+rows rho .8,0,-.8 each k 8,16; columns random uncertainty leverage adaptive
+[[67.1071 60.2287 73.4067 67.9766]
+ [72.2733 63.4429 75.6931 70.3279]
+ [67.0244 67.4898 66.2375 66.6706]
+ [72.3173 72.7146 71.5782 71.9076]
+ [67.1511 60.2783 73.2564 67.8724]
+ [72.2967 63.5222 75.6357 70.3094]]
+overall [69.695  64.6127 72.6346 69.1774]
+adaptive-random pp, seed SE -0.5175484551323785 0.05285139983945763
+seconds 1.1412141709999943
+Checkpoint: synthetic source direction, 12 seeds, 18432 distinct tasks, two label budgets per task, 128 held-out examples. Equal labels, not exact FLOPs. Adaptive heuristic fails versus random overall. Leverage wins aligned and reversed, loses on unrelated tasks. Next: compare diagnostic routing with shared pilot labels and learned calibration on separate tasks. No novelty or recursive improvement established.
