@@ -1,0 +1,5 @@
+# Experiment 85 — acceptance gate pilot
+
+Eight inherited lineages from experiment 84, two policy-training generations, four held-out probes per lineage, three candidates per policy. Three development tasks per probe. Guided and random policies tune scale and acceptance threshold with a 0.25 standard-deviation penalty; zero-threshold random baseline tunes scale only. All arms have matched candidate evaluations. Initial larger run timed out; reduced pilot completed in 5.69 seconds, peak RSS 140.64 MiB.
+
+Mean relative held-out gains: guided 2.0218%, random gated 1.7159%, zero-threshold random 5.1541%. Harm rates: 15.625%, 15.625%, 18.75%. Acceptance rates: 68.75%, 68.75%, 81.25%. Paired 95% seed-level CI for guided minus gated random: [-1.1505, 1.7623] percentage points; versus zero-threshold random: [-7.9637, 1.6990]. No significant advantage. 432 training and 288 testing candidate modifications; 48,000 gradient updates including pretraining. Synthetic pretrained networks, not LLMs. No RSI breakthrough. Next: larger preregistered replication and matched guided ungated ablation.
