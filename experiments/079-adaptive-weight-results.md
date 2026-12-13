@@ -1,0 +1,5 @@
+# Experiment 79 — adaptive mutation weighting
+
+16 paired seeds, six generations, six candidates per generation, three development tasks and four independent test tasks per seed. Inherit experiment 78 random-arm optimizer; exclude corresponding lineage from historical mutation data. Compare adaptive negative-reward weight (initial 0.5, candidate weights clipped to [0,1] at offsets -0.25,0,+0.25, two candidates each, inherit winning weight) with fixed 0.5, positive-only, and random multiscale. All guided arms generate six guided candidates. Fixed evaluator and matched candidate evaluations.
+
+Mean normalized test error: inherited 0.10666290173422313; adaptive 0.10112195661825185; fixed 0.1022305020674171; positive-only 0.1037864590174504; random 0.10543025628669914. Paired 95% t intervals for baseline minus adaptive: inherited [0.00165746,0.00942443]; fixed [-0.00191120,0.00412829]; positive-only [-0.00239587,0.00772487]; random [-0.00399471,0.01261131]. No demonstrated superiority over search baselines. CPU runtime 9.445 s, peak RSS 150.59 MiB. Synthetic pretrained networks, not LLMs; no exact FLOP matching; no RSI breakthrough.
