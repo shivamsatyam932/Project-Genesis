@@ -1,0 +1,4 @@
+# Experiment 88 — predictor refit
+Eight inherited lineages, three stages, 12 fresh test probes per lineage. Shared candidate pools; four training and four validation probes per stage. Ridge regularization evolves by selecting lambda/5, lambda, or lambda*5 within [0.05,125]. Fixed refit uses lambda=5 and the same data. Final test never used for selection.
+
+Mean relative gains (%): adaptive -0.9023, fixed refit -1.1159, frozen -2.0095, mean selection +0.1511. Harm rates: 26.04%, 27.08%, 32.29%, 31.25%. Paired 95% CI adaptive minus fixed refit: [-1.644,2.071] percentage points; versus frozen [-1.527,3.742]; versus mean [-3.999,1.892]. 5760 score calls, 115200 gradient updates, 8.878 seconds, 139.01 MiB peak RAM. No significant advantage; no RSI breakthrough. Shared evaluation budget but predictor fitting overhead differs. CPU synthetic neural tasks only.
