@@ -1,0 +1,5 @@
+# Experiment 114 — adaptive exploration gate
+
+Six inherited lineages, ten generations, three candidates plus incumbent, five development tasks per generation and eight independent final tasks per lineage. All evolving arms share candidate counts and task data. Gate mixes learned and uniform scale probabilities using clip(0.5+10*trust,0,1), with trust updated by EMA of reward times (learned probability minus 0.2). Separate selection, rollback and policy tasks.
+
+Mean held-out relative loss reduction (%): gate -1.742229; uniform -10.331789; learned -9.733113; unchanged 0. Paired 95% t intervals (percentage points): gate vs uniform [-13.490607,30.669727]; vs learned [-13.779504,29.761271]; vs unchanged [-6.150653,2.666194]. Harmful tasks: 26,27,23 of 48 respectively. Mean gate weight 0.507142. 3792 optimizer evaluations, 348 pretrained tasks, 59424 gradient updates, 9.449 seconds, peak RSS 144.33 MiB. Synthetic networks, six lineages, no GPU measurement. No RSI breakthrough; unchanged wins. Gate statistic is heuristic, not an unbiased policy comparison.
